@@ -497,6 +497,7 @@
         <p>a capsule game with a beat. drop capsules onto the board, match four of a colour, and zap every germ. a new board every day, and one to send a friend.</p>
         <p class="ethos">{ETHOS}</p>
         <p class="version">version {__APP_VERSION__}</p>
+        <button type="button" id="game-files" onclick={() => location.replace('/transfer.html')}>Save / load files</button>
         <button onclick={checkUpdate}>CHECK FOR UPDATE</button>
         {#if updateNote}<p role="status">{updateNote}</p>{/if}
         <p><a class="licences" href="/licenses.md" target="_blank" rel="noopener">licences</a></p>
